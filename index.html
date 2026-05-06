@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Amaan Javed portfolio website featuring projects, skills, experience, and contact details."
+    />
+    <title>Amaan Javed | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Amaan Javed home">
+        <span class="brand-mark">AJ</span>
+        <span>Amaan Javed</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero reveal" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio / Data Analyst</p>
+          <h1>Transforming raw data into dashboards, predictions, and decisions.</h1>
+          <p class="hero-text">
+            I build data projects that combine Python, SQL, Excel, dashboards, and machine
+            learning. My work focuses on finding patterns, monitoring systems, and presenting
+            insights clearly.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#contact">Work With Me</a>
+          </div>
+          <div class="hero-stack" aria-label="Core technology stack">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Excel</span>
+            <span>Power BI</span>
+            <span>Machine Learning</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Portfolio preview">
+          <div class="window">
+            <div class="window-bar">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="code-card">
+              <p><span>const</span> analyst = {</p>
+              <p>&nbsp;&nbsp;name: "Amaan Javed",</p>
+              <p>&nbsp;&nbsp;stack: ["Python", "SQL", "Excel", "Power BI"],</p>
+              <p>&nbsp;&nbsp;focus: "analytics + prediction systems"</p>
+              <p>};</p>
+            </div>
+          </div>
+          <div class="metric metric-one">
+            <strong>5</strong>
+            <span>Projects</span>
+          </div>
+          <div class="metric metric-two">
+            <strong>10+</strong>
+            <span>Core Skills</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro reveal">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Focused on insight, accuracy, and practical business value.</h2>
+        </div>
+        <p>
+          I enjoy working with data from collection to presentation: cleaning messy datasets,
+          writing queries, building dashboards, and using models to support better decisions.
+          This portfolio highlights data analysis, prediction, monitoring, and web projects.
+        </p>
+      </section>
+
+      <section class="section stats-band reveal" aria-label="Portfolio highlights">
+        <div class="stat-tile">
+          <span>01</span>
+          <strong>Data Analysis</strong>
+          <p>Cleaning, exploration, KPIs, and clear recommendations.</p>
+        </div>
+        <div class="stat-tile">
+          <span>02</span>
+          <strong>Prediction Models</strong>
+          <p>Classification workflows for attrition and risk detection.</p>
+        </div>
+        <div class="stat-tile">
+          <span>03</span>
+          <strong>System Monitoring</strong>
+          <p>Critical log tracking with PHP, Apache, and admin review flows.</p>
+        </div>
+      </section>
+
+      <section class="section projects-section reveal" id="projects">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Projects</h2>
+            <p class="section-subtitle">
+              A curated showcase of analytics, machine learning, monitoring, and interface work.
+            </p>
+          </div>
+          <span class="project-count-pill">5 Case Studies</span>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="web">
+            <div class="project-media media-coral">
+              <img src="assets/project-business.png" alt="Futuristic business landing page interface preview" />
+              <span class="project-badge">Frontend</span>
+            </div>
+            <div class="project-content">
+              <div>
+                <p class="project-type">Web Development</p>
+                <h3>Business Landing Page</h3>
+              </div>
+              <p>
+                A responsive marketing website with clear sections, strong calls to action,
+                and optimized layouts for mobile and desktop.
+              </p>
+              <div class="project-meta" aria-label="Project details">
+                <span>Responsive UI</span>
+                <span>Fast layout</span>
+              </div>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a href="#" aria-label="View Business Landing Page project">View case study</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app">
+            <div class="project-media media-green">
+              <img src="assets/project-task-dashboard.png" alt="Task dashboard app interface preview" />
+              <span class="project-badge">Dashboard</span>
+            </div>
+            <div class="project-content">
+              <div>
+                <p class="project-type">Web App</p>
+                <h3>Task Dashboard</h3>
+              </div>
+              <p>
+                A productivity dashboard for tracking tasks, deadlines, status, and quick
+                summaries in one focused workspace.
+              </p>
+              <div class="project-meta" aria-label="Project details">
+                <span>Dashboard</span>
+                <span>Workflow</span>
+              </div>
+              <div class="tags">
+                <span>React</span>
+                <span>State</span>
+                <span>UI</span>
+              </div>
+              <a href="#" aria-label="View Task Dashboard project">View case study</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="design">
+            <div class="project-media media-blue">
+              <img src="assets/project-portfolio.png" alt="Portfolio redesign interface preview" />
+              <span class="project-badge">UI System</span>
+            </div>
+            <div class="project-content">
+              <div>
+                <p class="project-type">Interface Design</p>
+                <h3>Portfolio Redesign</h3>
+              </div>
+              <p>
+                A visual redesign system with cleaner typography, reusable sections,
+                consistent spacing, and sharper project presentation.
+              </p>
+              <div class="project-meta" aria-label="Project details">
+                <span>Design system</span>
+                <span>Brand polish</span>
+              </div>
+              <div class="tags">
+                <span>Figma</span>
+                <span>Design System</span>
+                <span>Branding</span>
+              </div>
+              <a href="#" aria-label="View Portfolio Redesign project">View case study</a>
+            </div>
+          </article>
+
+          <article class="project-card featured-project reveal" data-category="data">
+            <div class="project-media media-gold">
+              <img src="assets/project-attrition.png" alt="Employee attrition prediction analytics dashboard preview" />
+              <span class="project-badge">Machine Learning</span>
+            </div>
+            <div class="project-content">
+              <div>
+                <p class="project-type">Data Science</p>
+                <h3>Employee Attrition Prediction</h3>
+              </div>
+              <p>
+                A machine learning project that analyzes employee data to predict attrition
+                risk and identify important workplace factors behind employee turnover.
+              </p>
+              <div class="project-meta" aria-label="Project details">
+                <span>Prediction</span>
+                <span>EDA</span>
+                <span>Model insights</span>
+              </div>
+              <div class="tags">
+                <span>Python</span>
+                <span>Machine Learning</span>
+                <span>Pandas</span>
+              </div>
+              <a href="#" aria-label="View Employee Attrition Prediction project">View case study</a>
+            </div>
+          </article>
+
+          <article class="project-card featured-project reveal" data-category="backend">
+            <div class="project-media media-graphite">
+              <img src="assets/project-log-monitoring.png" alt="Critical log monitoring system terminal and alert dashboard preview" />
+              <span class="project-badge">Monitoring</span>
+            </div>
+            <div class="project-content">
+              <div>
+                <p class="project-type">Backend System</p>
+                <h3>Critical Log Monitoring System</h3>
+              </div>
+              <p>
+                A PHP and Apache based monitoring system for tracking critical server logs,
+                identifying suspicious events, and helping administrators review issues quickly.
+              </p>
+              <div class="project-meta" aria-label="Project details">
+                <span>Alerts</span>
+                <span>Server logs</span>
+                <span>Admin review</span>
+              </div>
+              <div class="tags">
+                <span>PHP</span>
+                <span>Apache</span>
+                <span>Log Monitoring</span>
+              </div>
+              <a href="#" aria-label="View Critical Log Monitoring System project">View case study</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split reveal" id="skills">
+        <div>
+          <p class="eyebrow">Capabilities</p>
+          <h2>Skills</h2>
+          <p>
+            Data analyst skills focused on cleaning data, finding patterns,
+            building dashboards, and turning results into clear insights.
+          </p>
+          <div class="signal-panel" aria-label="Current focus">
+            <span class="signal-dot"></span>
+            <strong>Current focus</strong>
+            <p>Data analysis, business dashboards, SQL reporting, and machine learning basics.</p>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill reveal" style="--level: 88%">
+            <strong>Programming</strong>
+            <span>Python, Pandas, NumPy, data cleaning, exploratory data analysis</span>
+            <div class="skill-meter" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="skill reveal" style="--level: 84%">
+            <strong>Databases</strong>
+            <span>SQL, joins, filtering, aggregations, queries, relational databases</span>
+            <div class="skill-meter" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="skill reveal" style="--level: 90%">
+            <strong>Spreadsheets</strong>
+            <span>Microsoft Excel, formulas, pivot tables, charts, data validation</span>
+            <div class="skill-meter" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="skill reveal" style="--level: 82%">
+            <strong>Visualization</strong>
+            <span>Power BI, dashboards, reports, storytelling, KPI tracking</span>
+            <div class="skill-meter" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="skill reveal" style="--level: 74%">
+            <strong>Machine Learning</strong>
+            <span>Prediction models, classification, model evaluation, scikit-learn</span>
+            <div class="skill-meter" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="skill reveal" style="--level: 80%">
+            <strong>Tools</strong>
+            <span>Jupyter Notebook, Git, VS Code, CSV files, data presentation</span>
+            <div class="skill-meter" aria-hidden="true"><span></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tech-marquee" aria-label="Technology stack">
+        <div>
+          <span>Python</span>
+          <span>Excel</span>
+          <span>SQL</span>
+          <span>Power BI</span>
+          <span>Pandas</span>
+          <span>NumPy</span>
+          <span>Jupyter</span>
+          <span>PHP</span>
+          <span>Apache</span>
+          <span>scikit-learn</span>
+          <span>Python</span>
+          <span>Excel</span>
+          <span>SQL</span>
+          <span>Power BI</span>
+          <span>Pandas</span>
+          <span>NumPy</span>
+          <span>Jupyter</span>
+          <span>PHP</span>
+          <span>Apache</span>
+          <span>scikit-learn</span>
+        </div>
+      </section>
+
+      <section class="section timeline-section reveal" id="experience">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Journey</p>
+            <h2>Experience</h2>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span>2026</span>
+            <div>
+              <h3>Advanced Data Portfolio</h3>
+              <p>Built a futuristic portfolio to present data analysis, prediction, and monitoring projects.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span>2025</span>
+            <div>
+              <h3>Analytics Projects</h3>
+              <p>Worked with data dashboards, attrition prediction, SQL, Excel, and reporting workflows.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span>2024</span>
+            <div>
+              <h3>Technical Foundation</h3>
+              <p>Focused on programming fundamentals, databases, spreadsheet analysis, and web basics.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact reveal" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something polished.</h2>
+          <p>
+            Add your email, LinkedIn, GitHub, and resume link here so visitors can reach you
+            quickly.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:your.email@example.com">your.email@example.com</a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell me about your project"></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Message</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Amaan Javed. All rights reserved.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
